@@ -1,0 +1,4 @@
+# Content, privacy and ethics
+All eight sections have kk, ru and en entries in src/content.js. Introduction, education (university and major), selected study topics, programming interest, three project summaries, plans, professional contact and privacy are user-provided or based on prior project discussion. No awards are claimed. The previous school name is omitted from public content; this is a disclosed gap against the content brief. No photographs, certificates, imported icons or third-party images. No information about other people.
+
+Risks: oversharing (omit private identifiers and contact details); copyright (original text and CSS); false claims (describe learning, not awards or grades); translation bias (student review pending); account security (no login or credentials). Contact is a generic GitHub link rather than a personally identifying contact channel; a safe professional profile link can be added after approval.

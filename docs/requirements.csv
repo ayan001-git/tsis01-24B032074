@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Switch language via persistent buttons,high,1
+FR-02,FR,,Render introduction,high,1
+FR-03,FR,,Render education,high,1
+FR-04,FR,,Render learning topics,high,1
+FR-05,FR,,Render interests and activities,high,1
+FR-06,FR,,Render project descriptions,high,1
+FR-07,FR,,Render future plans,high,2
+FR-08,FR,,Render contact and privacy,high,2
+NFR-01,NFR,,No horizontal overflow at 375px,high,1
+NFR-02,NFR,,Keyboard controls have accessible names and focus styles,high,1
+NFR-03,NFR,,No private identifiers in website source,high,1
+NFR-04,NFR,,No third-party runtime dependencies or HTTP assets,high,2
+NFR-05,NFR,,Language preference survives reload or gracefully fails,high,2
+NFR-06,NFR,,Content dictionary is separate from UI and uses UTF-8,high,2
+US-01,US,FR-01,As a visitor I want to read in my language,high,1
+AC-01,AC,US-01,"Given home, When I select each language, Then HTML lang and content change",high,1
+US-02,US,FR-02,As a visitor I want to understand the author,high,1
+AC-02,AC,US-02,"Given home, When I read introduction and education, Then both are visible",high,1
+US-03,US,FR-04,As a visitor I want to see learning topics,high,1
+AC-03,AC,US-03,"Given home, When I navigate to learning, Then learning topics appear",high,1
+US-04,US,FR-06,As a visitor I want to explore projects,high,1
+AC-04,AC,US-04,"Given home, When I follow Explore projects, Then three descriptions appear",high,1
+US-05,US,FR-07,As a visitor I want to see plans,high,2
+AC-05,AC,US-05,"Given home, When I navigate to plans, Then future plans appear",high,2
+US-06,US,FR-08,As a visitor I want privacy-safe contact,high,2
+AC-06,AC,US-06,"Given home, When I navigate to contact and privacy, Then both sections exist without private contact details",high,2
