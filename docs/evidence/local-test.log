@@ -11,3 +11,6 @@ T-10 | AC-01 | failure handling | Select RU in opaque-origin test harness | Lang
 T-11 |  | accessibility | Press Tab after reload | Skip link receives focus | Skip link receives focus | PASS
 T-12 |  | security | Inspect DOM and network asset declarations | No HTTP assets, form, images or script errors | No HTTP assets, form, images or script errors | PASS
 T-13 | AC-01 | failure handling | Initialize new document without storage | English fallback | English fallback | PASS
+T-14 | AC-06 | links | Inspect contact link | Exact public HTTPS GitHub profile URL | Exact public HTTPS GitHub profile URL | PASS
+T-15 | AC-01 | language | Check all translated body, nav, project, title, metadata, contact and navigation accessible labels | All checked fields match selected dictionary for three languages | All checked fields match selected dictionary for three languages | PASS
+T-16 |  | responsive | Check 375px overflow in all three languages | No horizontal overflow in kk, ru and en | No horizontal overflow in kk, ru and en | PASS

@@ -12,4 +12,7 @@ T-10,AC-01,failure handling,Select RU in opaque-origin test harness,Language cha
 T-11,,accessibility,Press Tab after reload,Skip link receives focus,Skip link receives focus,PASS,2026-12-06,docs/evidence/T-11.png,
 T-12,,security,Inspect DOM and network asset declarations,"No HTTP assets, form, images or script errors","No HTTP assets, form, images or script errors",PASS,2026-12-06,docs/evidence/T-12.png,
 T-13,AC-01,failure handling,Initialize new document without storage,English fallback,English fallback,PASS,2026-12-06,docs/evidence/T-13.png,
-T-14,AC-02,deployment,Student opened published domain in Chrome,English desktop intro and education render,Screenshot shows intro and education on hosted domain,PASS,2026-12-06,docs/evidence/hosted-desktop-en.png,
+T-14,AC-06,links,Inspect contact link,Exact public HTTPS GitHub profile URL,Exact public HTTPS GitHub profile URL,PASS,2026-12-06,docs/evidence/T-14.png,
+T-15,AC-01,language,"Check all translated body, nav, project, title, metadata, contact and navigation accessible labels",All checked fields match selected dictionary for three languages,All checked fields match selected dictionary for three languages,PASS,2026-12-06,docs/evidence/T-15.png,
+T-16,,responsive,Check 375px overflow in all three languages,"No horizontal overflow in kk, ru and en","No horizontal overflow in kk, ru and en",PASS,2026-12-06,docs/evidence/T-16.png,
+T-17,AC-02,deployment,Student opened original published domain in Chrome,Original English desktop page renders,Original hosted screenshot shows English intro and education; corrected version not yet verified,PASS,2026-12-06,docs/evidence/hosted-desktop-en.png,

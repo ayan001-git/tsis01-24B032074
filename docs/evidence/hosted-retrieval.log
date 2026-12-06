@@ -1,0 +1,3 @@
+2026-12-06 — curl -IL --max-time 8 https://ayan-portfolio.freedev.app
+curl: (6) Could not resolve host: ayan-portfolio.freedev.app
+Environment-level DNS resolution failure; no remote HTTP/TLS verdict.

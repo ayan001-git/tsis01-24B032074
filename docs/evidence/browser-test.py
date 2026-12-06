@@ -35,6 +35,14 @@ try:
   def fallback():
    load();return page.locator('html').get_attribute('lang')=='en'
   test('AC-01','failure handling','Initialize new document without storage','English fallback',fallback)
+  test('AC-06','links','Inspect contact link','Exact public HTTPS GitHub profile URL',lambda:page.locator('#contact a').get_attribute('href')=='https://github.com/ayan001-git')
+  def all_localized():
+   for lang in ['kk','ru','en']:
+    page.locator(f'[data-testid="lang-{lang}"]').click()
+    if not page.evaluate("""lang=>{const d=window.PORTFOLIO[lang];return document.documentElement.lang===lang && document.title===d.title && document.querySelector('meta[name=description]').content===d.body[0] && document.querySelector('nav').getAttribute('aria-label')===d.navigation && document.querySelector('#contact a').textContent===d.contactLink && [...document.querySelectorAll('[data-body]')].every(el=>el.textContent===d.body[+el.dataset.body]) && [...document.querySelectorAll('[data-nav]')].every(el=>el.textContent===d.nav[+el.dataset.nav]) && [...document.querySelectorAll('[data-project]')].every(el=>el.textContent===d.projects[+el.dataset.project])}""",lang):return False
+   return True
+  test('AC-01','language','Check all translated body, nav, project, title, metadata, contact and navigation accessible labels','All checked fields match selected dictionary for three languages',all_localized)
+  test('','responsive','Check 375px overflow in all three languages','No horizontal overflow in kk, ru and en',lambda:all((page.locator(f'[data-testid="lang-{lang}"]').click() is None and page.evaluate('document.documentElement.scrollWidth <= innerWidth')) for lang in ['kk','ru','en']))
   b.close()
 finally:server.terminate()
 with (p/'docs/tests.csv').open('w',newline='',encoding='utf-8') as f: cw=csv.writer(f);cw.writerow(['test_id','ac_id','category','steps','expected','actual','result','date','evidence','fix']);cw.writerows(rows)

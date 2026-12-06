@@ -14,10 +14,10 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "User screenshot confirms hosted English desktop view; independent HTTPS and full hosted tests unavailable in assistant environment",
-    "Previous school omitted for privacy; professional contact method incomplete",
-    "Independent manual testing and teacher checkpoints pending",
-    "Complete six-stage AI transcript unavailable",
-    "Release tag and public repository contents must be verified after upload"
+    "Original hosted English desktop screenshot recorded; corrected hosted source upload and hosted HTTPS/language/mobile checks pending",
+    "Previous school withheld from public website for privacy; no invented achievements",
+    "Independent manual testing and teacher checkpoint approvals not supplied",
+    "Six actual conversation records include transcript limitations and do not establish six complete stage-specific exchanges",
+    "Student content and translation review required"
   ]
 }

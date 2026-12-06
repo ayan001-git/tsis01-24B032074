@@ -30,7 +30,7 @@ window.PORTFOLIO = {
       "Programming is my main interest. My learning activities include academic software projects and practice with algorithms. No awards or extracurricular distinctions are claimed.",
       "Three academic projects illustrate different parts of my learning.",
       "My goal is to continue developing in IT, strengthen software engineering fundamentals and build reliable applications.",
-      "I use GitHub to organize my software work. Direct contact details are intentionally not published.",
+      "My public GitHub profile contains software projects and learning materials. Direct personal contact details are not published.",
       "This site has no accounts, analytics, forms or cookies. It stores only the selected language locally when possible. No private identifiers, school name, grades or personal photos are published. Hosting providers may process technical access logs."
     ],
     "projects": [
@@ -40,7 +40,9 @@ window.PORTFOLIO = {
     ],
     "cta": "Explore projects",
     "language": "Language",
-    "footer": "Learning portfolio · Built with HTML, CSS and JavaScript"
+    "footer": "Learning portfolio · Built with HTML, CSS and JavaScript",
+    "contactLink": "Visit GitHub profile",
+    "navigation": "Main navigation"
   },
   "ru": {
     "title": "Аян | Учусь через разработку",
@@ -73,7 +75,7 @@ window.PORTFOLIO = {
       "Мой главный интерес — программирование. Учебная деятельность включает разработку проектов и практику алгоритмов. Награды и внеучебные достижения не заявлены.",
       "Три учебных проекта отражают разные направления моего обучения.",
       "Моя цель — развиваться в IT, укреплять основы программной инженерии и создавать надёжные приложения.",
-      "Я использую GitHub для организации программных проектов. Личные контактные данные не публикуются.",
+      "В моём публичном профиле GitHub представлены программные проекты и учебные материалы. Личные контактные данные не публикуются.",
       "На сайте нет аккаунтов, аналитики, форм и cookie. По возможности локально сохраняется только выбранный язык. Личные идентификаторы, название школы, оценки и фотографии не публикуются. Хостинг может вести технические журналы доступа."
     ],
     "projects": [
@@ -83,7 +85,9 @@ window.PORTFOLIO = {
     ],
     "cta": "Посмотреть проекты",
     "language": "Язык",
-    "footer": "Учебное портфолио · HTML, CSS и JavaScript"
+    "footer": "Учебное портфолио · HTML, CSS и JavaScript",
+    "contactLink": "Профиль GitHub",
+    "navigation": "Основная навигация"
   },
   "kk": {
     "title": "Аян | Бағдарламалау арқылы үйренемін",
@@ -116,7 +120,7 @@ window.PORTFOLIO = {
       "Негізгі қызығушылығым — бағдарламалау. Оқу барысында жобалар әзірлеп, алгоритмдерді жаттықтырамын. Марапаттар мен сабақтан тыс жетістіктер туралы мәлімдеме жоқ.",
       "Үш оқу жобасы білімімнің әртүрлі бағыттарын көрсетеді.",
       "Мақсатым — IT саласында даму, бағдарламалық инженерия негіздерін нығайту және сенімді қосымшалар жасау.",
-      "Бағдарламалық жобаларды ұйымдастыру үшін GitHub қолданамын. Жеке байланыс деректері жарияланбайды.",
+      "Менің ашық GitHub профилімде бағдарламалық жобалар мен оқу материалдары бар. Жеке байланыс деректері жарияланбайды.",
       "Сайтта аккаунттар, аналитика, формалар және cookie жоқ. Мүмкін болса, тек таңдалған тіл жергілікті сақталады. Жеке идентификаторлар, мектеп атауы, бағалар мен жеке фотосуреттер жарияланбайды. Хостинг техникалық кіру журналдарын жүргізуі мүмкін."
     ],
     "projects": [
@@ -126,6 +130,8 @@ window.PORTFOLIO = {
     ],
     "cta": "Жобаларды көру",
     "language": "Тіл",
-    "footer": "Оқу портфолиосы · HTML, CSS және JavaScript"
+    "footer": "Оқу портфолиосы · HTML, CSS және JavaScript",
+    "contactLink": "GitHub профилі",
+    "navigation": "Негізгі навигация"
   }
 };

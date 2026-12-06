@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as Portfolio page
+    participant JS as Language renderer
+    participant Dict as Translation dictionary
+    participant Store as Local storage
+    Visitor->>UI: Select kk, ru or en
+    UI->>JS: apply(language)
+    JS->>Dict: Read selected translation
+    Dict-->>JS: Titles, labels, content and metadata
+    JS->>UI: Update text, html lang and accessibility labels
+    JS->>Store: Save selected language
+    alt Storage unavailable
+        Store-->>JS: Exception
+        JS-->>UI: Continue without persistence
+    else Storage available
+        Store-->>JS: Preference saved
+    end
