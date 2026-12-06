@@ -1,0 +1,71 @@
+[**A.**](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#intro)
+
+ҚАЗРУС**ENG**
+
+[Home](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#intro)[Education](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#education)[Learning](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#subjects)[Interests](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#activities)[Projects](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#projects)[Plans](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#plans)[Contact](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#contact)[Privacy](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#privacy)
+
+**INFORMATION SYSTEMS / PORTFOLIO**
+
+**01 /**
+
+# Learning through software.
+
+I study Information Systems at KBTU. I enjoy programming and exploring how software ideas become useful systems.
+
+[**Explore projects**](https://ayan-portfolio.freedev.app/?utm_source=chatgpt.com#projects)
+
+**02 /**
+
+## Education
+
+Kazakh-British Technical University • Information Systems. Previous schooling is not disclosed on this public site.
+
+**03 /**
+
+## Selected learning portfolio
+
+Software engineering: requirements, testing and review. Go: concurrent task processing. Algorithms: graph and problem-solving practice. These are selected learning topics, not a transcript or grades.
+
+**04 /**
+
+## Interests & activities
+
+Programming is my main interest. My learning activities include academic software projects and practice with algorithms. No awards or extracurricular distinctions are claimed.
+
+**05 /**
+
+## Projects
+
+Three academic projects illustrate different parts of my learning.
+
+**01**
+
+Come-and-Find — Team e-commerce project; web interface, product catalog and collaboration.
+
+**02**
+
+Smart Campus — Fictional room availability checker; filtering, validation and regression testing.
+
+**03**
+
+SIS Text Analyzer — Go learning project; task queue and concurrent processing.
+
+**06 /**
+
+## What comes next
+
+My goal is to continue developing in IT, strengthen software engineering fundamentals and build reliable applications.
+
+**07 /**
+
+## Professional contact
+
+My public GitHub profile contains software projects and learning materials. Direct personal contact details are not published.
+
+[**Visit GitHub profile**](https://github.com/ayan001-git)
+
+**08 /**
+
+## Privacy
+
+This site has no accounts, analytics, forms or cookies. It stores only the selected language locally when possible. No private identifiers, school name, grades or personal photos are published. Hosting providers may process technical access logs.

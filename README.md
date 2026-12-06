@@ -14,3 +14,5 @@ Requirements and results: `docs/requirements.csv`, `docs/tests.csv`. Architectur
 
 ## Release
 The original v1.0 was published and verified on GitHub (8fda2506354050d87d876d6ae32c3e78118668dd). This correction package improves the contact link, localized navigation labels and evidence. Upload the corrected source to hosting and commit the correction before moving v1.0 to the corrected commit. Resolve the submitted tag with `git rev-parse v1.0`. The hosted English desktop observation relates to the original release; revised hosted checks, independent testing, teacher feedback and student approval are still open. Do not claim these as passed.
+
+Release evidence: corrected site text and GitHub commit/tag were confirmed on 2026-12-06. This documentation-only update requires the final v1.0 tag to be moved to the new commit before form submission. See docs/06_deployment.md for limitations.

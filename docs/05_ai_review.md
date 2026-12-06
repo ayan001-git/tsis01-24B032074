@@ -11,4 +11,4 @@ Assistant source-review and design decisions; independent student approval is no
 | R-06 | Link generic GitHub homepage | corrected | Provide a relevant public profile link instead | src/index.html, content.js; T-14 |
 | R-07 | Localize navigation accessible name and contact CTA | accepted | Consistent three-language experience | src/app.js, content.js; T-15 |
 
-The corrected source is covered by local regression checks. The original hosted screenshot is not evidence of the corrected version. Teacher and student reviews remain open.
+The corrected source is covered by local regression checks. The original hosted screenshot is not evidence of the corrected version; T-18 separately records the student-supplied corrected English page text. Exchanges 07, 02, 11, 10, 09 and 08 document release planning, implementation, hosted observation/testing, debugging, refactoring and review respectively. Earlier partial records are retained and labeled; student evaluation remains necessary. Teacher and student reviews remain open.
