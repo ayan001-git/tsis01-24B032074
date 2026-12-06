@@ -1,0 +1,4 @@
+URL: https://ayan-portfolio.freedev.app
+Commit: v1.0 (pending tag verification)
+Test credentials: not required
+Known limitations: see submission.json; hosted English desktop screenshot only; other hosted and independent checks pending.

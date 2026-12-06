@@ -1,0 +1,23 @@
+{
+  "student_id": "24B032074",
+  "full_name": "Tursynmamet Ayan",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://ayan-portfolio.freedev.app",
+  "repo_url": "https://github.com/ayan001-git/tsis01-24B032074",
+  "release_tag": "v1.0",
+  "vibe_platform": "ChatGPT",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "User screenshot confirms hosted English desktop view; independent HTTPS and full hosted tests unavailable in assistant environment",
+    "Previous school omitted for privacy; professional contact method incomplete",
+    "Independent manual testing and teacher checkpoints pending",
+    "Complete six-stage AI transcript unavailable",
+    "Release tag and public repository contents must be verified after upload"
+  ]
+}

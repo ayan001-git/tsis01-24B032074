@@ -1,0 +1,1 @@
+First generated HTML snapshot saved as first-output.html; it uses the same styles and scripts as src/. The exact original user prompt includes a school name; public-safe excerpt is stored instead. Full initial AI response is not archived. This is an evidence limitation.

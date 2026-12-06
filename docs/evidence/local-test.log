@@ -1,0 +1,13 @@
+T-01 | AC-01 | language | Select kk | Expected language and localized heading | Expected language and localized heading | PASS
+T-02 | AC-01 | language | Select ru | Expected language and localized heading | Expected language and localized heading | PASS
+T-03 | AC-01 | language | Select en | Expected language and localized heading | Expected language and localized heading | PASS
+T-04 | AC-02 | content | Inspect introduction and education | Both sections visible | Both sections visible | PASS
+T-05 | AC-03 | navigation | Click Learning | Subjects anchor and section visible | Subjects anchor and section visible | PASS
+T-06 | AC-04 | navigation | Click Explore projects | Three project cards | Three project cards | PASS
+T-07 | AC-05 | navigation | Click Plans | Plans anchor and section visible | Plans anchor and section visible | PASS
+T-08 | AC-06 | privacy | Navigate to Contact and Privacy | Both sections visible; no private contact data | Both sections visible; no private contact data | PASS
+T-09 |  | responsive | Resize viewport to 375px | No horizontal overflow | No horizontal overflow | PASS
+T-10 | AC-01 | failure handling | Select RU in opaque-origin test harness | Language changes even when storage unavailable | Language changes even when storage unavailable | PASS
+T-11 |  | accessibility | Press Tab after reload | Skip link receives focus | Skip link receives focus | PASS
+T-12 |  | security | Inspect DOM and network asset declarations | No HTTP assets, form, images or script errors | No HTTP assets, form, images or script errors | PASS
+T-13 | AC-01 | failure handling | Initialize new document without storage | English fallback | English fallback | PASS
